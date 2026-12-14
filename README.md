@@ -14,9 +14,9 @@ I work on **robot control, modelling and machine learning**, from simulation to 
 | [**force-control-2R-robot**](https://github.com/AbelDIGUET1/force-control-2R-robot) | Force control of a 2R robot in contact with an elastic wall: P / PI, position vs velocity inner loop | MATLAB, Simulink, Python |
 
 ## Skills
-**Languages:** C/C++, Python, MATLAB, SQL
-**Robotics:** ROS2, CoppeliaSim, MuJoCo / Gymnasium, kinematics, control, reinforcement learning (PPO, SAC)
-**Embedded:** STM32 + FreeRTOS, Raspberry Pi, Dynamixel motors
-**Other:** Fusion 360, 3D printing, scikit-learn, OpenCV
+- **Languages:** C/C++, Python, MATLAB, SQL
+- **Robotics:** ROS2, CoppeliaSim, MuJoCo / Gymnasium, kinematics, control, reinforcement learning (PPO, SAC)
+- **Embedded:** STM32 + FreeRTOS, Raspberry Pi, Dynamixel motors
+- **Other:** Fusion 360, 3D printing, scikit-learn, OpenCV
 
 📫 [LinkedIn](https://www.linkedin.com/in/abel-diguet-25703b39a/)
