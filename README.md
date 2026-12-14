@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Abel Diguet 👋
 
-<!--
-**AbelDIGUET1/AbelDIGUET1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Robotics engineering student at **Polytech Montpellier** (Microelectronics & Control, robotics track).
+I work on **robot control, modelling and machine learning**, from simulation to real hardware.
 
-Here are some ideas to get you started:
+🔎 **Looking for a 6-month final-year internship in robotics, starting March 2027.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it is | Tools |
+|---|---|---|
+| [**PFE_endoscope**](https://github.com/AbelDIGUET1/PFE_endoscope) | Kinematic modelling, teleoperation and breathing-motion compensation for a flexible medical endoscope robot (ILY®, STERLAB) – *in progress* | MATLAB, Python, CoppeliaSim |
+| [**yokobo-sound-mapping**](https://github.com/AbelDIGUET1/yokobo-sound-mapping) | Internship at GVLab, University of Tokyo: restoration of a social robot and unsupervised classification of its motion sounds | Python, librosa, scikit-learn, Dynamixel, Raspberry Pi |
+| [**force-control-2R-robot**](https://github.com/AbelDIGUET1/force-control-2R-robot) | Force control of a 2R robot in contact with an elastic wall: P / PI, position vs velocity inner loop | MATLAB, Simulink, Python |
+
+## Skills
+**Languages:** C/C++, Python, MATLAB, SQL
+**Robotics:** ROS2, CoppeliaSim, MuJoCo / Gymnasium, kinematics, control, reinforcement learning (PPO, SAC)
+**Embedded:** STM32 + FreeRTOS, Raspberry Pi, Dynamixel motors
+**Other:** Fusion 360, 3D printing, scikit-learn, OpenCV
+
+📫 [LinkedIn](https://www.linkedin.com/in/abel-diguet-25703b39a/)
